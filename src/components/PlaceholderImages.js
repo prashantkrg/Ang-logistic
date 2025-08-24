@@ -1,0 +1,18 @@
+// Placeholder images for development
+export const placeholderImages = {
+  logo: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='60' viewBox='0 0 200 60'%3E%3Crect width='200' height='60' fill='%23url(%23grad)'/%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%231e40af'/%3E%3Cstop offset='100%25' stop-color='%23f59e0b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ctext x='100' y='35' text-anchor='middle' fill='white' font-family='Arial' font-size='16' font-weight='bold'%3EANG LOGISTICS%3C/text%3E%3C/svg%3E",
+  
+  team: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='300' viewBox='0 0 500 300'%3E%3Crect width='500' height='300' fill='%23f3f4f6'/%3E%3Ctext x='250' y='140' text-anchor='middle' fill='%236b7280' font-family='Arial' font-size='18'%3ETeam Photo%3C/text%3E%3Ctext x='250' y='170' text-anchor='middle' fill='%236b7280' font-family='Arial' font-size='14'%3EReplace with actual team image%3C/text%3E%3C/svg%3E",
+  
+  fleet1: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='250' viewBox='0 0 400 250'%3E%3Crect width='400' height='250' fill='%23e5e7eb'/%3E%3Ctext x='200' y='115' text-anchor='middle' fill='%234b5563' font-family='Arial' font-size='16'%3EHeavy Duty Truck%3C/text%3E%3Ctext x='200' y='140' text-anchor='middle' fill='%236b7280' font-family='Arial' font-size='12'%3EFleet Image 1%3C/text%3E%3C/svg%3E",
+  
+  fleet2: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='250' viewBox='0 0 400 250'%3E%3Crect width='400' height='250' fill='%23e5e7eb'/%3E%3Ctext x='200' y='115' text-anchor='middle' fill='%234b5563' font-family='Arial' font-size='16'%3EMedium Freight Vehicle%3C/text%3E%3Ctext x='200' y='140' text-anchor='middle' fill='%236b7280' font-family='Arial' font-size='12'%3EFleet Image 2%3C/text%3E%3C/svg%3E",
+  
+  fleet3: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='250' viewBox='0 0 400 250'%3E%3Crect width='400' height='250' fill='%23e5e7eb'/%3E%3Ctext x='200' y='115' text-anchor='middle' fill='%234b5563' font-family='Arial' font-size='16'%3EExpress Delivery Van%3C/text%3E%3Ctext x='200' y='140' text-anchor='middle' fill='%236b7280' font-family='Arial' font-size='12'%3EFleet Image 3%3C/text%3E%3C/svg%3E",
+  
+  client1: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='80' viewBox='0 0 150 80'%3E%3Crect width='150' height='80' fill='%23f9fafb' stroke='%23e5e7eb'/%3E%3Ctext x='75' y='35' text-anchor='middle' fill='%236b7280' font-family='Arial' font-size='12'%3EClient Logo%3C/text%3E%3Ctext x='75' y='50' text-anchor='middle' fill='%236b7280' font-family='Arial' font-size='10'%3E1%3C/text%3E%3C/svg%3E",
+  
+  client2: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='80' viewBox='0 0 150 80'%3E%3Crect width='150' height='80' fill='%23f9fafb' stroke='%23e5e7eb'/%3E%3Ctext x='75' y='35' text-anchor='middle' fill='%236b7280' font-family='Arial' font-size='12'%3EClient Logo%3C/text%3E%3Ctext x='75' y='50' text-anchor='middle' fill='%236b7280' font-family='Arial' font-size='10'%3E2%3C/text%3E%3C/svg%3E",
+  
+  client3: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='80' viewBox='0 0 150 80'%3E%3Crect width='150' height='80' fill='%23f9fafb' stroke='%23e5e7eb'/%3E%3Ctext x='75' y='35' text-anchor='middle' fill='%236b7280' font-family='Arial' font-size='12'%3EClient Logo%3C/text%3E%3Ctext x='75' y='50' text-anchor='middle' fill='%236b7280' font-family='Arial' font-size='10'%3E3%3C/text%3E%3C/svg%3E"
+};

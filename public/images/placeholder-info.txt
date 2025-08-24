@@ -1,0 +1,14 @@
+Image Files Needed:
+- logo.png (Company logo)
+- truck.jpg (Hero background - trucks)
+- team.jpg (About us team photo)
+- warehouse.jpg (Warehousing service)
+- cargo.jpg (Cargo shipping)
+- fleet1.jpg (Fleet vehicle 1)
+- fleet2.jpg (Fleet vehicle 2)
+- fleet3.jpg (Fleet vehicle 3)
+- client1.png (Client logo)
+- client2.png (Client logo)
+- client3.png (Client logo)
+
+Note: Replace these placeholder references with your actual image files.
